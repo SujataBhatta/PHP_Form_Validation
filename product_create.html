@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Create</title>
+</head>
+<body>
+
+    <h2>Product Create</h2>
+    <form action="product_store.php" method="POST" enctype="multipart/form-data">
+        
+        <div>
+            <label for="category_id">Category:</label><br>
+            <select id="category_id" name="category_id" required>
+                <option value="">-- Select Category --</option>
+                <option value="1">Electronics</option>
+                <option value="2">Apparel</option>
+                <option value="3">Home Goods</option>
+            </select>
+        </div><br>
+
+        <div>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required>
+        </div><br>
+
+        <div>
+            <label for="price">Price:</label><br>
+            <input type="number" step="0.01" id="price" name="price" required>
+        </div><br>
+
+        <div>
+            <label>Status:</label><br>
+            <input type="radio" id="p_publish" name="status" value="publish" checked>
+            <label for="p_publish">Publish</label>
+            
+            <input type="radio" id="p_unpublish" name="status" value="unpublish">
+            <label for="p_unpublish">Unpublish</label>
+        </div><br>
+
+        <div>
+            <label for="description">Description:</label><br>
+            <textarea id="description" name="description" rows="5" cols="40"></textarea>
+        </div><br>
+
+        <div>
+            <label for="image">Image:</label><br>
+            <input type="file" id="image" name="image" accept="image/*" required>
+        </div><br>
+
+        <div>
+            <button type="submit" name="save">Save</button>
+            <button type="reset" name="reset">Reset</button>
+        </div>
+
+    </form>
+
+</body>
+</html>

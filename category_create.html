@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category Create</title>
+</head>
+<body>
+
+    <h2>Category Create</h2>
+    <form action="category_store.php" method="POST">
+        
+        <div>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required>
+        </div><br>
+
+        <div>
+            <label for="rank">Rank:</label><br>
+            <input type="number" id="rank" name="rank" required>
+        </div><br>
+
+        <div>
+            <label>Status:</label><br>
+            <input type="radio" id="publish" name="status" value="publish" checked>
+            <label for="publish">Publish</label>
+            
+            <input type="radio" id="unpublish" name="status" value="unpublish">
+            <label for="unpublish">Unpublish</label>
+        </div><br>
+
+        <div>
+            <button type="submit" name="save">Save</button>
+            <button type="reset" name="reset">Reset</button>
+        </div>
+        
+    </form>
+
+</body>
+</html>
